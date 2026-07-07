@@ -1,0 +1,262 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Mediterranean Timeline (800–323 BC)</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    body { font-family: 'Inter', sans-serif; }
+    html { scroll-behavior: smooth; }
+    ::-webkit-scrollbar { width: 6px; height: 6px; }
+    ::-webkit-scrollbar-track { background: #0f172a; }
+    ::-webkit-scrollbar-thumb { background: #334155; border-radius: 3px; }
+    ::-webkit-scrollbar-thumb:hover { background: #f59e0b; }
+  </style>
+</head>
+<body class="bg-[#090d16] text-slate-200 antialiased selection:bg-amber-500 selection:text-black">
+
+  <header class="relative border-b border-slate-800 bg-slate-900/60 py-12 px-4 text-center">
+    <h1 class="text-3xl md:text-5xl font-black tracking-tight text-white max-w-4xl mx-auto uppercase">
+      The Mediterranean Timeline (800–323 BC)
+    </h1>
+    <p class="text-slate-400 max-w-2xl mx-auto mt-3 text-sm md:text-base font-medium">
+      An unvarnished, high-detail breakdown of the political betrayals, military innovations, and systemic instability that shaped the ancient Greek world.
+    </p>
+
+    <nav class="flex flex-wrap justify-center gap-2 mt-6 max-w-lg mx-auto text-xs font-bold">
+      <button onclick="scrollToSection('profiles')" class="px-3.5 py-2 rounded-lg bg-slate-800 border border-slate-700 hover:border-slate-500 text-slate-300 transition">Strategic Profiles</button>
+      <button onclick="scrollToSection('master-table')" class="px-3.5 py-2 rounded-lg bg-slate-800 border border-slate-700 hover:border-slate-500 text-slate-300 transition">Core Events</button>
+      <button onclick="scrollToSection('tactical-visuals')" class="px-3.5 py-2 rounded-lg bg-slate-800 border border-slate-700 hover:border-slate-500 text-slate-300 transition">Tactical Layouts</button>
+      <button onclick="scrollToSection('historical-acts')" class="px-3.5 py-2 rounded-lg bg-slate-800 border border-slate-700 hover:border-slate-500 text-slate-300 transition">Detailed Acts</button>
+      <button onclick="scrollToSection('olympic-registry')" class="px-3.5 py-2 rounded-lg bg-amber-950/40 border border-amber-500/30 text-amber-400 transition">114 Olympiads</button>
+    </nav>
+  </header>
+
+  <main class="max-w-5xl mx-auto px-4 py-12 space-y-20">
+
+    <section id="profiles" class="scroll-mt-6">
+      <div class="mb-6 border-l-4 border-amber-500 pl-3">
+        <h2 class="text-xl md:text-2xl font-extrabold text-white uppercase tracking-tight">Strategic Profiles: Athens vs. Sparta</h2>
+        <p class="text-slate-400 text-xs mt-0.5">The structural differences behind the two dominant powers of the Aegean.</p>
+      </div>
+
+      <div class="grid md:grid-cols-2 gap-4">
+        <div class="bg-slate-900/40 border border-slate-800 rounded-xl p-5">
+          <span class="text-xs font-bold text-blue-400 uppercase tracking-wider">Maritime Power</span>
+          <h3 class="text-lg font-bold text-white mt-0.5">Athens</h3>
+          <ul class="mt-3 space-y-2.5 text-xs md:text-sm text-slate-300">
+            <li><strong>Doctrine:</strong> Imperial expansion fueled by a massive trireme navy and funded through forced tribute.</li>
+            <li><strong>Economy:</strong> High-volume maritime commerce, silver mining, and a standard currency accepted region-wide.</li>
+            <li><strong>Logistics:</strong> Heavily reliant on maritime trade routes for basic grain imports, making them vulnerable to sea blockades.</li>
+            <li><strong>Internal System:</strong> Direct democracy for citizens, counterbalanced by an immense slave population and the complete subjugation of women.</li>
+          </ul>
+        </div>
+
+        <div class="bg-slate-900/40 border border-slate-800 rounded-xl p-5">
+          <span class="text-xs font-bold text-rose-400 uppercase tracking-wider">Land Power</span>
+          <h3 class="text-lg font-bold text-white mt-0.5">Sparta</h3>
+          <ul class="mt-3 space-y-2.5 text-xs md:text-sm text-slate-300">
+            <li><strong>Doctrine:</strong> Extreme isolationist militarism designed to maintain total domestic suppression over their slave population.</li>
+            <li><strong>Economy:</strong> Strictly agrarian, rejecting commerce. Used heavy iron bars for currency to intentionally stifle trade.</li>
+            <li><strong>Logistics:</strong> Domestically self-sufficient via regional slave labor, but severely limited by a critically small population of true citizens.</li>
+            <li><strong>Internal System:</strong> Oligarchic dual-monarchy supported by an overseer council. Women held unusual economic power, owning roughly 40% of the land.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="master-table" class="scroll-mt-6">
+      <div class="mb-6 border-l-4 border-amber-500 pl-3">
+        <h2 class="text-xl md:text-2xl font-extrabold text-white uppercase tracking-tight">The Master Timeline of Core Events</h2>
+        <p class="text-slate-400 text-xs mt-0.5">Key political turning points and military engagements from 800 to 323 BC.</p>
+      </div>
+
+      <div class="overflow-x-auto rounded-xl border border-slate-800 bg-slate-900/20">
+        <table class="w-full text-left text-xs md:text-sm border-collapse">
+          <thead>
+            <tr class="bg-slate-900 border-b border-slate-800 text-slate-300 font-bold uppercase tracking-wider">
+              <th class="p-3">Date</th>
+              <th class="p-3">The Event</th>
+              <th class="p-3">Key Figures</th>
+              <th class="p-3">Observational Analysis</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-slate-800/60 text-slate-300">
+            <tr class="hover:bg-slate-900/30 transition">
+              <td class="p-3 font-bold text-amber-400 whitespace-nowrap">776 BC</td>
+              <td class="p-3 font-bold text-white">First Recorded Olympic Games</td>
+              <td class="p-3 text-slate-400">Coroebus of Elis</td>
+              <td class="p-3">A localized short sprint that grew into a pan-Hellenic institution capable of enforcing regional military truces.</td>
+            </tr>
+            <tr class="hover:bg-slate-900/30 transition">
+              <td class="p-3 font-bold text-amber-400 whitespace-nowrap">743–724 BC</td>
+              <td class="p-3 font-bold text-white">First Messenian War</td>
+              <td class="p-3 text-slate-400">Sparta vs. Messenia</td>
+              <td class="p-3">Sparta systematically conquers its neighbor, enslaving the population and laying the groundwork for its militarized slave state.</td>
+            </tr>
+            <tr class="hover:bg-slate-900/30 transition">
+              <td class="p-3 font-bold text-amber-400 whitespace-nowrap">621 BC</td>
+              <td class="p-3 font-bold text-white">Draco’s Law Code</td>
+              <td class="p-3 text-slate-400">Draco (Athens)</td>
+              <td class="p-3 text-rose-400">A heavy-handed code punishing minor infractions with death—an attempt to curb civil unrest through absolute state violence.</td>
+            </tr>
+            <tr class="hover:bg-slate-900/30 transition">
+              <td class="p-3 font-bold text-amber-400 whitespace-nowrap">594 BC</td>
+              <td class="p-3 font-bold text-white">Solon’s Constitutional Reforms</td>
+              <td class="p-3 text-slate-400">Solon (Athens)</td>
+              <td class="p-3">Averts a full-scale agrarian civil war by outlawing debt slavery, rewriting the constitution, and restructuring voting power by wealth instead of birth.</td>
+            </tr>
+            <tr class="hover:bg-slate-900/30 transition">
+              <td class="p-3 font-bold text-amber-400 whitespace-nowrap">550 BC</td>
+              <td class="p-3 font-bold text-white">Achaemenid Empire Founded</td>
+              <td class="p-3 text-slate-400">Cyrus the Great</td>
+              <td class="p-3">Cyrus unifies the Persian tribes, conquers Lydia and Babylon, and establishes the largest centralized administrative empire seen to date.</td>
+            </tr>
+            <tr class="hover:bg-slate-900/30 transition">
+              <td class="p-3 font-bold text-amber-400 whitespace-nowrap">508 BC</td>
+              <td class="p-3 font-bold text-white">Establishment of Democracy</td>
+              <td class="p-3 text-slate-400">Cleisthenes (Athens)</td>
+              <td class="p-3 text-emerald-400">Dismantles traditional aristocratic family cartels by mixing the citizenry into ten new geographic tribes. Highly disruptive, but it worked.</td>
+            </tr>
+            <tr class="hover:bg-slate-900/30 transition">
+              <td class="p-3 font-bold text-amber-400 whitespace-nowrap">490 BC</td>
+              <td class="p-3 font-bold text-white">Battle of Marathon</td>
+              <td class="p-3 text-slate-400">Miltiades vs. Datis</td>
+              <td class="p-3">Athenian hoplites utilize a deliberate double envelopment to crush a superior Persian amphibious force without Spartan assistance.</td>
+            </tr>
+            <tr class="hover:bg-slate-900/30 transition">
+              <td class="p-3 font-bold text-amber-400 whitespace-nowrap">480 BC</td>
+              <td class="p-3 font-bold text-white">Thermopylae &amp; Salamis</td>
+              <td class="p-3 text-slate-400">Leonidas &amp; Themistocles</td>
+              <td class="p-3">A tactical delay on land allows Athens to execute a decisive naval ambush in the narrow straits of Salamis, crippling the Persian fleet.</td>
+            </tr>
+            <tr class="hover:bg-slate-900/30 transition">
+              <td class="p-3 font-bold text-amber-400 whitespace-nowrap">479 BC</td>
+              <td class="p-3 font-bold text-white">Battle of Plataea</td>
+              <td class="p-3 text-slate-400">Pausanias vs. Mardonius</td>
+              <td class="p-3">A rare instance of Greek unification; a massive combined land force destroys the remaining Persian occupation army.</td>
+            </tr>
+            <tr class="hover:bg-slate-900/30 transition">
+              <td class="p-3 font-bold text-amber-400 whitespace-nowrap">454 BC</td>
+              <td class="p-3 font-bold text-white">Delian League Treasury Transfer</td>
+              <td class="p-3 text-slate-400">Pericles (Athens)</td>
+              <td class="p-3 text-amber-400">Athens moves the allied treasury from Delos to its own acropolis, effectively turning a defensive alliance into a coercive maritime empire.</td>
+            </tr>
+            <tr class="hover:bg-slate-900/30 transition">
+              <td class="p-3 font-bold text-amber-400 whitespace-nowrap">431–404 BC</td>
+              <td class="p-3 font-bold text-white">Peloponnesian War</td>
+              <td class="p-3 text-slate-400">Athens vs. Sparta</td>
+              <td class="p-3 text-rose-400">A destructive, 27-year war of attrition that permanently bankrupts the Greek city-states both economically and morally.</td>
+            </tr>
+            <tr class="hover:bg-slate-900/30 transition">
+              <td class="p-3 font-bold text-amber-400 whitespace-nowrap">415–413 BC</td>
+              <td class="p-3 font-bold text-white">Sicilian Expedition</td>
+              <td class="p-3 text-slate-400">Alcibiades &amp; Nicias</td>
+              <td class="p-3 text-rose-500">An act of immense strategic overreach. Athens commits and loses its entire reserve fleet and army in a failed siege of Syracuse.</td>
+            </tr>
+            <tr class="hover:bg-slate-900/30 transition">
+              <td class="p-3 font-bold text-amber-400 whitespace-nowrap">401 BC</td>
+              <td class="p-3 font-bold text-white">March of the Ten Thousand</td>
+              <td class="p-3 text-slate-400">Xenophon &amp; Cyrus the Younger</td>
+              <td class="p-3">A mercenary force is stranded deep within the Persian Empire and executes a 1,000-mile fighting retreat, exposing Persia's internal structural weakness.</td>
+            </tr>
+            <tr class="hover:bg-slate-900/30 transition">
+              <td class="p-3 font-bold text-amber-400 whitespace-nowrap">371 BC</td>
+              <td class="p-3 font-bold text-white">Battle of Leuctra</td>
+              <td class="p-3 text-slate-400">Epaminondas (Thebes)</td>
+              <td class="p-3">Thebes utilizes revolutionary asymmetrical infantry tactics to permanently shatter Spartan military supremacy.</td>
+            </tr>
+            <tr class="hover:bg-slate-900/30 transition">
+              <td class="p-3 font-bold text-amber-400 whitespace-nowrap">338 BC</td>
+              <td class="p-3 font-bold text-white">Battle of Chaeronea</td>
+              <td class="p-3 text-slate-400">Philip II &amp; Alexander</td>
+              <td class="p-3">The Macedonian professional army systematically dismantles allied Greek forces, ending the era of city-state independence.</td>
+            </tr>
+            <tr class="hover:bg-slate-900/30 transition">
+              <td class="p-3 font-bold text-amber-400 whitespace-nowrap">331 BC</td>
+              <td class="p-3 font-bold text-white">Battle of Gaugamela</td>
+              <td class="p-3 text-slate-400">Alexander the Great</td>
+              <td class="p-3">Alexander uses an aggressive wedge formation to split the center of the vast Persian line, forcing Darius III into a permanent retreat.</td>
+            </tr>
+            <tr class="hover:bg-slate-900/30 transition">
+              <td class="p-3 font-bold text-amber-400 whitespace-nowrap">323 BC</td>
+              <td class="p-3 font-bold text-white">Death of Alexander</td>
+              <td class="p-3 text-slate-400">Alexander III of Macedon</td>
+              <td class="p-3">Alexander dies of a sudden illness in Babylon at age 32, leaving no clear heir and triggering 50 years of brutal succession wars.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="tactical-visuals" class="scroll-mt-6 bg-slate-900/30 p-6 rounded-xl border border-slate-800">
+      <div class="mb-6 border-l-4 border-amber-500 pl-3">
+        <h2 class="text-xl md:text-2xl font-extrabold text-white uppercase tracking-tight">🎨 Tactical Visual Diagrams</h2>
+        <p class="text-slate-400 text-xs mt-0.5">Vector architectural layouts explaining the strategic geography and innovations of the period.</p>
+      </div>
+
+      <div class="space-y-12">
+        <div>
+          <h4 class="text-sm md:text-base font-bold text-slate-200 mb-1">🗺️ The 480 BC Persian Invasion Route & Double-Front Trap</h4>
+          <p class="text-slate-400 text-xs mb-3">Geographic chokepoints used by the Greek allied forces to neutralize Persian numerical superiority.</p>
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 350" class="w-full h-auto bg-slate-950 border border-slate-800 rounded-lg">
+            <rect width="700" height="350" fill="#0b0f19"/>
+            <path d="M 0,220 C 150,220 200,80 350,80 C 450,80 500,280 700,280 L 700,350 L 0,350 Z" fill="#1e293b" opacity="0.6"/>
+            <path d="M 0,250 C 120,250 180,110 330,110 C 430,110 480,310 700,310" fill="none" stroke="#334155" stroke-width="3"/>
+            <text x="30" y="40" fill="#ffffff" font-size="18" font-weight="800">THE 480 BC PERSIAN INVASION CHOKEPOINTS</text>
+            <text x="30" y="60" fill="#64748b" font-size="11">Strategic defense utilization of land and maritime geography</text>
+            <path d="M 50,150 Q 200,50 400,140 T 600,250" fill="none" stroke="#3b82f6" stroke-width="4" stroke-dasharray="8,4"/>
+            <text x="110" y="95" fill="#60a5fa" font-size="11" font-weight="bold">Persian Fleet (1,000+ Vessels)</text>
+            <path d="M 50,280 Q 220,200 380,260 T 580,330" fill="none" stroke="#ef4444" stroke-width="4"/>
+            <text x="120" y="315" fill="#f87171" font-size="11" font-weight="bold">Persian Land Forces (200k+ Infantry)</text>
+            <circle cx="340" cy="225" r="7" fill="#ef4444"/>
+            <circle cx="340" cy="225" r="14" fill="#ef4444" opacity="0.2"/>
+            <text x="340" y="190" fill="#f8fafc" font-size="11" font-weight="bold" text-anchor="middle">Thermopylae (Land Defile)</text>
+            <text x="340" y="205" fill="#94a3b8" font-size="10" text-anchor="middle">Delaying Action via Spartan Vanguard</text>
+            <circle cx="510" cy="230" r="7" fill="#3b82f6"/>
+            <circle cx="510" cy="230" r="14" fill="#3b82f6" opacity="0.2"/>
+            <text x="510" y="195" fill="#f8fafc" font-size="11" font-weight="bold" text-anchor="middle">Salamis (Naval Chokepoint)</text>
+            <text x="510" y="208" fill="#94a3b8" font-size="10" text-anchor="middle">Athenian Flank Ambush in Narrow Strait</text>
+          </svg>
+        </div>
+
+        <div>
+          <h4 class="text-sm md:text-base font-bold text-slate-200 mb-1">🔨 The Macedonian "Hammer and Anvil" Tactical Mechanism</h4>
+          <p class="text-slate-400 text-xs mb-3">The combat system developed to hold an enemy line fixed while executing an armored flank elimination.</p>
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 320" class="w-full h-auto bg-slate-950 border border-slate-800 rounded-lg">
+            <rect width="600" height="320" fill="#0b0f19"/>
+            <text x="30" y="40" fill="#ffffff" font-size="16" font-weight="800">THE MACEDONIAN HAMMER &amp; ANVIL SYSTEM</text>
+            <text x="30" y="58" fill="#64748b" font-size="11">Tactical operational interaction between specialized arms</text>
+            <rect x="200" y="100" width="200" height="40" fill="#ef4444" rx="4"/>
+            <text x="300" y="124" fill="#fff" font-size="11" font-weight="bold" text-anchor="middle">Opposing Force Line (Engaged / Fixed)</text>
+            <rect x="200" y="200" width="200" height="30" fill="#3b82f6" rx="4"/>
+            <text x="300" y="218" fill="#fff" font-size="11" font-weight="bold" text-anchor="middle">THE ANVIL: Heavy Phalanx (18-21ft Sarissas)</text>
+            <line x1="300" y1="195" x2="300" y2="150" stroke="#3b82f6" stroke-width="3" marker-end="url(#b-arr)"/>
+            <path d="M 450,240 C 520,240 520,70 410,70 L 320,70" fill="none" stroke="#f59e0b" stroke-width="4" stroke-dasharray="6,4"/>
+            <rect x="420" y="225" width="110" height="30" fill="#f59e0b" rx="4"/>
+            <text x="475" y="243" fill="#fff" font-size="10" font-weight="bold" text-anchor="middle">Companion Cavalry</text>
+            <text x="475" y="275" fill="#f59e0b" font-size="11" font-weight="bold" text-anchor="middle">THE HAMMER</text>
+            <line x1="320" y1="70" x2="300" y2="90" stroke="#f59e0b" stroke-width="4" marker-end="url(#o-arr)"/>
+            <text x="300" y="52" fill="#f59e0b" font-size="11" font-weight="bold" text-anchor="middle">Rear Kinetic Penetration</text>
+            <defs>
+              <marker id="b-arr" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                <path d="M 0 0 L 10 5 L 0 10 z" fill="#3b82f6"/>
+              </marker>
+              <marker id="o-arr" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                <path d="M 0 0 L 10 5 L 0 10 z" fill="#f59e0b"/>
+              </marker>
+            </defs>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <section id="historical-acts" class="scroll-mt-6 space-y-4">
+      <div class="mb-6 border-l-4 border-amber-500 pl-3">
+        <h2 class="text-xl md:text-2xl font-extrabold text-white uppercase tracking-tight">🎭 Structural Narrative of the Five Acts</h2>
+        <p class="text-
